@@ -24,7 +24,7 @@
     <img src="images/logo.png" alt="Logo" width="80" height="80">
   </a>
 
-<h3 align="center">project_title</h3>
+<h3 align="center">Global_api_project</h3>
 
   <p align="center">
     The global project api project reduces stress created upon picking a day to meet
