@@ -27,7 +27,7 @@
 <h3 align="center">project_title</h3>
 
   <p align="center">
-    project_description
+    The global project api project reduces stress created upon picking a day to meet
     <br />
     <a href="https://github.com/github_username/repo_name"><strong>Explore the docs »</strong></a>
     <br />
